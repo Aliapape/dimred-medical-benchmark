@@ -1,0 +1,11 @@
+OVA_Breast (1545, 10935) pos 344
+OVA_Breast LEAKAGE {'auc_proper': {False: 0.488, True: 0.96}, 'auc_leaky': {False: 0.598, True: 0.961}}
+OVA_Breast None    AUC=0.975 (1796405457)
+OVA_Breast ANOVA   AUC=0.966 (1796405567)
+OVA_Breast PCA     AUC=0.976 (1796405743)
+OVA_Breast L1      AUC=0.968 (1796405906)
+OVA_Breast RF-imp  AUC=0.974 (1796406831)
+OVA_Breast MI      AUC=0.967 (1796409197)
+OVA_Breast ICA     AUC=0.975 (1796409535)
+OVA_Breast KPCA    AUC=0.971 (1796409700)
+ALL DONE

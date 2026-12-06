@@ -1,0 +1,56 @@
+WDBC (569, 30) pos 212
+WDBC LEAKAGE {'auc_proper': {False: 0.495, True: 0.989}, 'auc_leaky': {False: 0.504, True: 0.989}}
+WDBC       None    AUC=0.994 (1796404683)
+WDBC       ANOVA   AUC=0.986 (1796404691)
+WDBC       PCA     AUC=0.993 (1796404699)
+WDBC       L1      AUC=0.993 (1796404707)
+WDBC       RF-imp  AUC=0.988 (1796404739)
+WDBC       MI      AUC=0.988 (1796404749)
+WDBC       ICA     AUC=0.990 (1796404758)
+WDBC       KPCA    AUC=0.990 (1796404767)
+WDBC       BPSO    AUC=0.991 (1796405158)
+Arrhythmia (452, 279) pos 207
+Arrhythmia LEAKAGE {'auc_proper': {False: 0.515, True: 0.799}, 'auc_leaky': {False: 0.596, True: 0.811}}
+Arrhythmia None    AUC=0.814 (1796405174)
+Arrhythmia ANOVA   AUC=0.798 (1796405183)
+Arrhythmia PCA     AUC=0.815 (1796405194)
+Arrhythmia L1      AUC=0.815 (1796405203)
+Arrhythmia RF-imp  AUC=0.831 (1796405243)
+Arrhythmia MI      AUC=0.807 (1796405279)
+Arrhythmia ICA     AUC=0.815 (1796405290)
+Arrhythmia KPCA    AUC=0.807 (1796405300)
+Arrhythmia BPSO    AUC=0.828 (1796405625)
+Colon (62, 2000) pos 22
+Colon LEAKAGE {'auc_proper': {False: 0.462, True: 0.837}, 'auc_leaky': {False: 0.75, True: 0.903}}
+Colon      None    AUC=0.889 (1796405634)
+Colon      ANOVA   AUC=0.881 (1796405640)
+Colon      PCA     AUC=0.853 (1796405646)
+Colon      L1      AUC=0.905 (1796405652)
+Colon      RF-imp  AUC=0.878 (1796405675)
+Colon      MI      AUC=0.880 (1796405813)
+Colon      ICA     AUC=0.846 (1796405820)
+Colon      KPCA    AUC=0.887 (1796405826)
+Colon      BPSO    AUC=0.874 (1796406079)
+Leukemia (72, 7129) pos 25
+Leukemia LEAKAGE {'auc_proper': {False: 0.504, True: 0.952}, 'auc_leaky': {False: 0.856, True: 0.965}}
+Leukemia   None    AUC=0.990 (1796406094)
+Leukemia   ANOVA   AUC=0.968 (1796406102)
+Leukemia   PCA     AUC=0.974 (1796406111)
+Leukemia   L1      AUC=0.981 (1796406119)
+Leukemia   RF-imp  AUC=0.993 (1796406149)
+Leukemia   MI      AUC=0.991 (1796406627)
+Leukemia   ICA     AUC=0.976 (1796406636)
+Leukemia   KPCA    AUC=0.929 (1796406643)
+Leukemia   BPSO    AUC=0.992 (1796406899)
+Prostate (102, 12600) pos 50
+Prostate LEAKAGE {'auc_proper': {False: 0.511, True: 0.944}, 'auc_leaky': {False: 0.825, True: 0.975}}
+Prostate   None    AUC=0.942 (1796406926)
+Prostate   ANOVA   AUC=0.950 (1796406936)
+Prostate   PCA     AUC=0.900 (1796406949)
+Prostate   L1      AUC=0.949 (1796406962)
+Prostate   RF-imp  AUC=0.959 (1796407004)
+Prostate   MI      AUC=0.963 (1796407895)
+Prostate   ICA     AUC=0.923 (1796407910)
+Prostate   KPCA    AUC=0.890 (1796407920)
+Prostate   BPSO    AUC=0.961 (1796408189)
+ALL DONE
